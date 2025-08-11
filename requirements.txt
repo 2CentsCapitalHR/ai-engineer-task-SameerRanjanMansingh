@@ -1,0 +1,5 @@
+chromadb
+
+python-docx
+
+pip install llama-index llama-index-vector-stores-chroma
